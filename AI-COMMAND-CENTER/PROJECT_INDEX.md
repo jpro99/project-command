@@ -12,7 +12,7 @@ Control Tower reads this first. Update when paths/priorities change.
 |---|---------|------|-------|----------|----------|
 | 1 | My Bankruptcy | `C:\Projects\ChapterAI` | pnpm monorepo, Next.js, Turbo, Postgres | **active / mature** | **P0** |
 | 2 | Takeoff Pro | `C:\Projects\Contractor take off estimator` | Next 15, Prisma 7, Supabase, PDF.js | **active** | **P0** |
-| 3 | Demand Generator Pro | `C:\Projects\demand-generator-pro-temp` | Next 16, Postgres, PDF/AI | **active** | **P1** |
+| 3 | Demand Generator Pro | `C:\vercel generator` *(Vercel copy)* | Next 16, Postgres, PDF/AI | **active** | **P1** |
 | 4 | DunningGuard | `C:\Projects\DunningGuard` | Next 16, Supabase, Stripe Connect | **mature** | **P1** |
 | 5 | Kepi Travel | `C:\Projects\Kepi Travel\kepi-travel-reborn` | Next, MapLibre, Clerk, Redis, Capacitor | **active** | **P1** |
 | 6 | Kepi Search | `C:\Projects\Kepi Search\kepi-search` | Next, MapLibre, Turf | **active** | **P2** |
@@ -27,6 +27,7 @@ Control Tower reads this first. Update when paths/priorities change.
 | Path | Why skipped |
 |------|-------------|
 | `C:\Projects\Bankrupty` | Duplicate of ChapterAI — same `my-bankruptcy` codebase |
+| `C:\Projects\demand-generator-pro-temp` | Duplicate of `C:\vercel generator` — same GitHub repo, same commit |
 | `C:\Projects\Project Command` | Meta workspace — hosts this Command Center |
 | `C:\Projects\face_body_lotion` | Empty folder |
 | `C:\Projects\test` | Empty folder |
@@ -73,13 +74,16 @@ Control Tower reads this first. Update when paths/priorities change.
 | Field | Value |
 |-------|-------|
 | **Name** | Demand Letter Generator |
-| **Path** | `C:\Projects\demand-generator-pro-temp` |
+| **Path (Vercel / primary)** | `C:\vercel generator` |
+| **Alt path** | `C:\Projects\demand-generator-pro-temp` — same repo, duplicate clone |
+| **GitHub** | https://github.com/jpro99/Demand-Generator-Pro (also `demand-generator-pro`) |
 | **Stack** | Next 16, React 19, TS, Postgres, NextAuth, Vercel Blob, Gemini/OpenAI, PDF parse |
 | **Purpose** | Legal demand letter generator — matters, docs, medical bills, AI extraction |
-| **Maturity** | Active; temp folder name |
+| **Maturity** | Active |
 | **Priority** | **P1** |
 | **Bot strategy** | God Bot + PDF Worker + AI Worker; read `AGENTS.md` (port **3001**, migration order quirks) |
 | **God Bot** | `projects/demand-generator-pro.md` |
+| **Note** | Do **not** copy this app into `project-command` — link only. Two local folders = same code; pick one to edit. |
 
 ---
 

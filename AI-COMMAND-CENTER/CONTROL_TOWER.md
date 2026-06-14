@@ -58,10 +58,11 @@ CONTROL TOWER (you)
 
 ## Project roots (scan base)
 
-All major repos live under:
+Most repos live under `C:\Projects\`. Exceptions:
 
 ```
-C:\Projects\
+C:\vercel generator\     ← Demand Generator (Vercel working copy)
+C:\Projects\             ← everything else
 ```
 
 Command Center lives at:
@@ -76,7 +77,7 @@ C:\Projects\Project Command\AI-COMMAND-CENTER\
 |---------|------------------|
 | My Bankruptcy | `C:\Projects\ChapterAI` (or `Bankrupty`) |
 | Takeoff Pro | `C:\Projects\Contractor take off estimator` |
-| Demand Generator | `C:\Projects\demand-generator-pro-temp` |
+| Demand Generator | `C:\vercel generator` (alt: `demand-generator-pro-temp`) |
 | DunningGuard | `C:\Projects\DunningGuard` |
 | Edgar | `C:\Projects\All In One Edgar` |
 | Kepi Search | `C:\Projects\Kepi Search\kepi-search` |

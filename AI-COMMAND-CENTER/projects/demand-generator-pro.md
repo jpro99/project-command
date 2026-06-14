@@ -7,7 +7,9 @@ Project God Bot for **Demand Letter Generator** (legal demand letters + doc AI).
 | Field | Value |
 |-------|-------|
 | Owner | Jeff |
-| Repo path | `C:\Projects\demand-generator-pro-temp` |
+| **Repo path (use this)** | `C:\vercel generator` |
+| Alt path | `C:\Projects\demand-generator-pro-temp` — duplicate clone, same GitHub repo |
+| GitHub | https://github.com/jpro99/Demand-Generator-Pro |
 | npm name | `demand-letter-frontend` |
 | Maturity | **active** |
 | Priority | **P1** |
